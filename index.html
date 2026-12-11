@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090d18">
+  <title>MLBB Card Generator</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="mark">M</div>
+      <div><p class="eyebrow">MOBILE LEGENDS • PLAYER CARD</p><h1>MLBB <span>Card</span></h1></div>
+      <div class="status"><i></i> API CONNECT</div>
+    </header>
+
+    <section class="panel">
+      <div class="intro">
+        <p class="eyebrow">PROFILE POSTER GENERATOR</p>
+        <h2>Your profile,<br><span>your card.</span></h2>
+        <p class="muted">Masukkan User ID Mobile Legends. Server ID tidak diminta pada form ini.</p>
+      </div>
+
+      <form id="form">
+        <label for="playerId">USER ID</label>
+        <div class="input-row">
+          <input id="playerId" name="playerId" inputmode="numeric" autocomplete="off"
+                 placeholder="Contoh: 45861402" maxlength="20" required>
+          <button id="submit" type="submit"><span>Generate</span><b>↗</b></button>
+        </div>
+        <p class="hint">Gunakan ID akun yang ingin dibuatkan card-nya.</p>
+      </form>
+
+      <div id="message" class="message" role="status">Masukkan ID untuk mulai.</div>
+      <section id="result" class="result" hidden>
+        <div class="result-head"><div><p class="eyebrow">GENERATED OUTPUT</p><h3>Player Card</h3></div><button id="download" class="secondary" type="button">Download</button></div>
+        <div class="image-wrap"><img id="card" alt="MLBB player card"></div>
+      </section>
+    </section>
+    <footer>Unofficial community utility • Not affiliated with Moonton</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
